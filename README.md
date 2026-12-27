@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="shoulderskating.png" alt="Shoulderskating icon" width="300">
+  <img src="icon.png" alt="Shoulderskating icon" width="300">
 </p>
 
 <h1 align="center">SHOULDERSKATING</h1>

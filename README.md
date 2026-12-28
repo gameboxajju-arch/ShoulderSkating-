@@ -113,7 +113,3 @@ See [compatibility.json](compatibility.json) and [smod/sunrise-mod.toml](smod/su
 ShoulderSkating is based on the camera concept and upstream work of [Shoulder Surfing Reloaded](https://modrinth.com/mod/shoulder-surfing-reloaded), created by its original authors and contributors (including the upstream [GitHub project](https://github.com/Exopandora/ShoulderSurfing)). The Sunrise port was made by arismoko and further modified by Azhar. The Modrinth page is credited as the source for the reference screenshots above.
 
 The original project code and assets retain their MIT licensing. The terms for Azhar's modifications are stated at the top of [LICENSE](LICENSE). See [NOTICE](NOTICE) for attribution details.
-
----
-
-Inspired by the source-first repository organization of [LetMeAFK](https://github.com/skyeslav/letmeafk). This project is not affiliated with LetMeAFK or its authors.

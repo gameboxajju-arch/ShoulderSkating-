@@ -1,16 +1,15 @@
 ShoulderSkating for Sunrise 26.3 (version 0.5.4)
 
-A port of Shoulder Surfing Reloaded (5.3.1) by Exopandora and contributors.
-Original source: https://github.com/Exopandora/ShoulderSurfing
-Original licence: MIT
+Upstream project and inspiration:
+Shoulder Surfing Reloaded by its original authors and contributors.
+Modrinth: https://modrinth.com/mod/shoulder-surfing-reloaded
+Source repository: https://github.com/Exopandora/ShoulderSurfing
 
-Ported to Sunrise by arismoko: the camera, picking, crosshair and input rules are
-implemented in Rust on Sunrise's typed mod API (no Java code is included). This port is
-distributed under the same licence as the original (MIT); the licence text is in LICENSE.
+The README screenshot gallery identifies the supplied reference screenshots
+from the original Shoulder Surfing Reloaded Modrinth project. They are credited
+to that upstream project and are not claimed as original ShoulderSkating
+screenshots.
 
-The original project's MIT-licensed resources are carried over as they are: the language
-files (assets/shouldersurfing/lang), the three crosshair sprites
-(assets/shouldersurfing/textures/gui/sprites/hud) and the mod icon (icon.png). The
-shouldersurfing.option.* labels in the English language file were added for this port.
-
-Modified by Azhar. Azhar's own changes are covered by the terms at the top of LICENSE.
+The Sunrise port was made by arismoko. Further modifications and repository
+packaging are by Azhar. The original project code and assets retain their
+applicable MIT license; see LICENSE for the license text and notices.

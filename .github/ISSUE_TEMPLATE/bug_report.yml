@@ -1,0 +1,55 @@
+name: Bug report
+description: Report a reproducible problem with ShoulderSkating.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Before submitting, check the README, compatibility information and existing issues. Do not include private server addresses, passwords or tokens."
+  - type: input
+    id: version
+    attributes:
+      label: ShoulderSkating version
+      placeholder: "0.5.4"
+    validations:
+      required: true
+  - type: input
+    id: minecraft
+    attributes:
+      label: Minecraft version
+    validations:
+      required: true
+  - type: input
+    id: sunrise
+    attributes:
+      label: Sunrise version or revision
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Give clear steps that reproduce the problem.
+      placeholder: "1. ...\n2. ...\n3. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs or screenshots
+      description: Remove tokens, passwords and private information before sharing.
+      render: text
+    validations:
+      required: false

@@ -19,7 +19,6 @@ The project is organized as a source-first repository, inspired by the layout an
 ## Quick start
 
 - **Toggle shoulder-surfing view:** open **Options → Controls → Shoulder Surfing** and bind **Enter Shoulder Surfing**. It is unbound by default. You can also use the perspective-cycle key (normally **F5**) to move through enabled camera views.
-- **F3 three times:** this shortcut is not implemented in the current source yet, so pressing F3 three times will not toggle ShoulderSkating in this version.
 
 ## Features
 

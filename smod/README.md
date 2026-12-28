@@ -1,6 +1,6 @@
-# Shoulder Surfing Reloaded
+# ShoulderSkating
 
-A Sunrise 26.3 client-only port of [Shoulder Surfing Reloaded](https://github.com/Exopandora/ShoulderSurfing) (5.3.1) by Exopandora and contributors (MIT).
+ShoulderSkating is a Sunrise 26.3 client-only Rust port of [Shoulder Surfing Reloaded](https://github.com/Exopandora/ShoulderSurfing) (5.3.1) by Exopandora and contributors (MIT).
 
 ## What it does
 

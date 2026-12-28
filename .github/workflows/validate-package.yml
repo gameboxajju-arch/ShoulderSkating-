@@ -1,0 +1,54 @@
+name: Validate distributable package
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "shoulderSkating.smod"
+      - ".github/workflows/validate-package.yml"
+  pull_request:
+    paths:
+      - "shoulderSkating.smod"
+      - ".github/workflows/validate-package.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Validate .smod archive and required files
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+
+          archive = Path("shoulderSkating.smod")
+          if not archive.is_file():
+              raise SystemExit("shoulderSkating.smod is missing")
+
+          with ZipFile(archive) as package:
+              bad = package.testzip()
+              if bad:
+                  raise SystemExit(f"Corrupt archive member: {bad}")
+              names = set(package.namelist())
+
+          required = {
+              "Cargo.toml",
+              "sunrise-mod.toml",
+              "src/lib.rs",
+              "page.toml",
+              "LICENSE",
+              "NOTICE",
+          }
+          missing = sorted(required - names)
+          if missing:
+              raise SystemExit("Missing required package files: " + ", ".join(missing))
+
+          print(f"Validated {archive}: {len(names)} archive entries.")
+          PY

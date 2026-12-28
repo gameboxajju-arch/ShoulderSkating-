@@ -1,4 +1,4 @@
-![ShoulderSkating banner](banner.svg)
+![ShoulderSkating banner](shoulderskating-banner.gif)
 
 # ShoulderSkating
 

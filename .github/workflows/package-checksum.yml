@@ -27,7 +27,7 @@ jobs:
         run: sha256sum shoulderSkating.smod > shoulderSkating.smod.sha256
 
       - name: Upload checksum file
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: shoulderSkating-sha256
           path: shoulderSkating.smod.sha256

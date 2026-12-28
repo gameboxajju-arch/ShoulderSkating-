@@ -1,4 +1,4 @@
-Shoulder Surfing Reloaded for Sunrise 26.3 (version 0.5.0)
+ShoulderSkating for Sunrise 26.3 (version 0.5.4)
 
 A port of Shoulder Surfing Reloaded (5.3.1) by Exopandora and contributors.
 Original source: https://github.com/Exopandora/ShoulderSurfing
@@ -11,7 +11,6 @@ distributed under the same licence as the original (MIT); the licence text is in
 The original project's MIT-licensed resources are carried over as they are: the language
 files (assets/shouldersurfing/lang), the three crosshair sprites
 (assets/shouldersurfing/textures/gui/sprites/hud) and the mod icon (icon.png). The
-`shouldersurfing.option.*` labels in the English language file were added for this port.
-
+shouldersurfing.option.* labels in the English language file were added for this port.
 
 Modified by Azhar. Azhar's own changes are covered by the terms at the top of LICENSE.

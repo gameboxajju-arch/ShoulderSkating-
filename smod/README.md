@@ -28,6 +28,26 @@ Client-side only: works in single player and on any multiplayer server. Server c
 - The original's plugin API and its Create, Curios, Cobblemon and Jade integrations do not apply to a native Sunrise mod.
 - The perspective is kept as a camera type plus the mod's own shoulder-surfing flag, so the shoulder view is shown as the third-person-back view by anything else that reads the camera type.
 
+## Settings
+
+Open **Options → Mods → Shoulder Surfing Reloaded** to configure the mod. The current build exposes **93 settings** grouped into the sections below. Open **Options → Controls → Shoulder Surfing** to rebind its 19 key mappings.
+
+- **Camera** — set the shoulder camera's X/Y/Z position, movement limits, adjustment step size and transition speed. Dynamic offsets and per-situation multipliers/modifiers adapt the view while sprinting, aiming, fall-flying, climbing or riding. You can also enable the decoupled camera, choose view-bobbing behavior, control how the camera-distance attribute is applied, and optionally override FOV.
+- **Perspective** — choose the default view (first person, third-person back/front or shoulder surfing), remember the last view, replace the normal third-person-back view with shoulder surfing, and enable or disable individual perspectives.
+- **Player** — control when the player is hidden or made transparent, including while looking up, aiming or climbing. Choose when the player's body turns to follow item use, attacks, interactions or picking, and tune turning speed, lock time and camera-to-player rotation.
+- **Object Picker** — set the custom camera ray distance, choose whether entity and block targeting originate from the player or camera, and choose which ray determines the picked target.
+- **Crosshair** — choose adaptive, dynamic or static crosshair styles (including first-person-style variants), set visibility separately for each perspective, and configure the obstruction indicator and its distance limits.
+- **GUI** — enable or disable the held-map item overlay, choose its top/bottom anchor, adjust its scale and set its edge insets.
+- **Audio** — optionally center nearby player sounds around the player's position when shoulder surfing.
+
+### Key mappings
+
+The six **Adjust Camera** bindings move the camera left/right, up/down and in/out while held. **Swap Shoulder** mirrors the horizontal offset; **Free Look** temporarily moves the camera independently; the perspective toggle/enter bindings switch directly between first person, third-person front/back and shoulder surfing. Some perspective bindings are unbound by default, so assign them in **Options → Controls**.
+
+### List configuration
+
+Offset presets and matching lists are stored in `config/shouldersurfing-client.toml`, not in the in-game settings page. This includes offset presets, blocks ignored by camera collision, invisible entities that cannot be picked, and item/animation/component lists used by the adaptive crosshair. Item, block and entity entries are regular expressions matched against the full identifier. The file is hot-reloaded when edited.
+
 ## Configuration
 
 - In-game settings: **Options → Mods → Shoulder Surfing Reloaded**; key mappings in **Options → Controls**

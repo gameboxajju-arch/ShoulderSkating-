@@ -1,0 +1,35 @@
+name: Package checksum
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "shoulderSkating.smod"
+      - ".github/workflows/package-checksum.yml"
+  pull_request:
+    paths:
+      - "shoulderSkating.smod"
+      - ".github/workflows/package-checksum.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checksum:
+    name: Generate SHA-256 checksum
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Generate checksum
+        run: sha256sum shoulderSkating.smod > shoulderSkating.smod.sha256
+
+      - name: Upload checksum file
+        uses: actions/upload-artifact@v4
+        with:
+          name: shoulderSkating-sha256
+          path: shoulderSkating.smod.sha256
+          if-no-files-found: error
+          retention-days: 90

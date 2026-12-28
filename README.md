@@ -31,21 +31,17 @@ See [smod/README.md](smod/README.md) for the detailed feature list, known differ
 
 ## Screenshots
 
-The following are reference screenshots of the original [Shoulder Surfing Reloaded project on Modrinth](https://modrinth.com/mod/shoulder-surfing-reloaded), included to illustrate the camera style and settings that inspired this port. They are **not presented as newly captured ShoulderSkating gameplay**.
+These reference images show the original [Shoulder Surfing Reloaded project on Modrinth](https://modrinth.com/mod/shoulder-surfing-reloaded). They are included to illustrate the upstream shoulder-camera view and settings that inspired this port; they are **not claimed as original ShoulderSkating screenshots**.
 
-### Shoulder / third-person views
+### Shoulder / third-person POV
 
-| Wide view | Closer view | Alternate view |
-|---|---|---|
-| ![Shoulder Surfing Reloaded reference: wide shoulder view](smod/page/shoulder-view-1.jpg) | ![Shoulder Surfing Reloaded reference: closer shoulder view](smod/page/shoulder-view-2.jpg) | ![Shoulder Surfing Reloaded reference: alternate shoulder view](smod/page/shoulder-view-3.jpg) |
+![Shoulder Surfing Reloaded — three shoulder-camera reference views](smod/page/shoulder-views.jpg)
 
-### Settings and key bindings
+### Original settings menu
 
-| Camera settings | Key bindings |
-|---|---|
-| ![Original Shoulder Surfing Reloaded camera settings](smod/page/original-camera-settings.jpg) | ![Original Shoulder Surfing Reloaded key bindings](smod/page/original-key-bindings.jpg) |
+![Shoulder Surfing Reloaded — camera and key-binding settings](smod/page/settings-views.jpg)
 
-*Screenshot credit: Shoulder Surfing Reloaded, by its original authors and contributors. Source: [Modrinth project page](https://modrinth.com/mod/shoulder-surfing-reloaded).*
+*Screenshot credit: Shoulder Surfing Reloaded and its original authors/contributors. Source: [Modrinth project page](https://modrinth.com/mod/shoulder-surfing-reloaded). The upstream project is licensed under MIT; see [its Modrinth page](https://modrinth.com/mod/shoulder-surfing-reloaded) and [source repository](https://github.com/Exopandora/ShoulderSurfing).*
 
 ## Install
 

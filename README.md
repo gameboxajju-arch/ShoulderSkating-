@@ -54,6 +54,18 @@ After launching, open **Options → Mods → Shoulder Surfing Reloaded** to conf
 
 Only install mod packages from sources you trust. Check the compatibility information before use.
 
+## Documentation
+
+- [Controls reference](docs/CONTROLS.md)
+- [Configuration guide](docs/CONFIGURATION.md)
+- [Compatibility policy](docs/COMPATIBILITY.md)
+- [Troubleshooting](docs/TROUBLESHOOTING.md)
+- [Support](SUPPORT.md)
+- [Security policy](SECURITY.md)
+- [Contributor code of conduct](CODE_OF_CONDUCT.md)
+- [Contributing guide](CONTRIBUTING.md)
+- [Changelog](CHANGELOG.md)
+
 ## Build from source
 
 The unpacked Rust project is in `smod/`. You need the compatible Rust toolchain and Sunrise mod CLI.
@@ -74,7 +86,7 @@ The Sunrise SDK and native compatibility revisions are pinned in `smod/sunrise-m
 .
 ├── .github/
 │   ├── ISSUE_TEMPLATE/      # Bug report and feature request forms
-│   ├── workflows/           # Metadata, formatting, package and source checks
+│   ├── workflows/           # Metadata, formatting, checksum, package and source checks
 │   ├── PULL_REQUEST_TEMPLATE.md
 │   └── release.yml          # Automated release-note categories
 ├── smod/
@@ -87,7 +99,7 @@ The Sunrise SDK and native compatibility revisions are pinned in `smod/sunrise-m
 │   ├── README.md            # Detailed feature and settings guide
 │   ├── LICENSE
 │   └── NOTICE
-├── CHANGELOG.md             # Version history and compatibility notes
+├── docs/                    # Controls, configuration, compatibility and troubleshooting\n├── SECURITY.md              # Private vulnerability reporting guidance\n├── SUPPORT.md               # User support guidance\n├── CODE_OF_CONDUCT.md       # Community expectations\n├── CHANGELOG.md             # Version history and compatibility notes
 ├── RELEASE_NOTES.md         # Prepared notes for the current package
 ├── compatibility.json       # Supported game/SDK revision metadata
 ├── horizon-registry.toml    # Registry metadata
@@ -106,7 +118,7 @@ GitHub Actions provides four focused workflows:
 - **Repository checks** validate the compatibility JSON, registry and mod TOML metadata, and confirm required project files are present.
 - **Rust formatting** checks formatting of the Rust source with `cargo fmt --check`.
 - **Package validation** checks that the distributable archive is readable and contains the required manifests, source entry point and legal files.
-- **Source extraction** can unpack the checked-in `.smod` archive into `smod/` when the source directory is not already present.
+- **Source extraction** can unpack the checked-in `.smod` archive into `smod/` when the source directory is not already present.\n- **Metadata validation** parses project and localization JSON/TOML files.\n- **Package checksum** creates a SHA-256 checksum file as a downloadable Actions artifact when the package changes. Dependabot checks GitHub Actions dependencies weekly.
 
 These workflows do not automatically compile the mod with the Sunrise SDK, publish a release, or upload a new mod package. Release publication remains a deliberate maintainer action.
 

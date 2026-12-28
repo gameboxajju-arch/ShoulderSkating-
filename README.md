@@ -6,7 +6,7 @@
   <a href="https://github.com/gameboxajju-arch/ShoulderSkating-/releases/latest"><img src="https://img.shields.io/github/v/release/gameboxajju-arch/ShoulderSkating-" alt="Latest release"></a>
   <a href="https://github.com/gameboxajju-arch/ShoulderSkating-/actions/workflows/extract-smod-source.yml"><img src="https://github.com/gameboxajju-arch/ShoulderSkating-/actions/workflows/extract-smod-source.yml/badge.svg" alt="Source extraction"></a>
   <a href="https://github.com/gameboxajju-arch/ShoulderSkating-/stargazers"><img src="https://img.shields.io/github/stars/gameboxajju-arch/ShoulderSkating-" alt="Stars"></a>
-  <a href="https://img.shields.io/github/license/gameboxajju-arch/ShoulderSkating-"><img src="https://img.shields.io/badge/license-see%20LICENSE-blue" alt="License"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-see%20LICENSE-blue" alt="License"></a>
   <a href="https://github.com/gameboxajju-arch/ShoulderSkating-/commits/main"><img src="https://img.shields.io/github/last-commit/gameboxajju-arch/ShoulderSkating-" alt="Last commit"></a>
 </p>
 
@@ -43,7 +43,7 @@ See [smod/README.md](smod/README.md) for the detailed feature list, known differ
 3. Install the local `.smod` file using the launcher's mod installation screen.
 4. Enable the mod in the launcher and start a compatible game instance.
 
-The package is a native mod. Only install it if you trust the source, and make sure your Minecraft, Sunrise and mod versions match.
+The package is a native mod. Only install it if you trust the source, and make sure your Minecraft, Sunrise and mod versions match. The checked-in `.smod` is the original distributable and has been preserved; the updated ShoulderSkating display name is in the source manifest. A newly built `.smod` is needed for that manifest change to appear in the installed package.
 
 ## Build from source
 
@@ -91,7 +91,7 @@ The Sunrise SDK revision is pinned in `smod/sunrise-mod.toml`. The Sunrise mod t
 - **Extract packaged Rust source** unpacks the original `.smod` archive into `smod/` when the package or README changes, and can also be run manually from the Actions tab.
 - **Validate distributable package** checks that the archive is readable and contains the required Rust source and mod manifests.
 
-Both workflows preserve the original `.smod` file. They do not publish a new release automatically.
+Both workflows preserve the original `.smod` file. They do not compile a new package or publish a release automatically.
 
 ## Compatibility
 

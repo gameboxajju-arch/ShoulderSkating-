@@ -1,0 +1,35 @@
+name: Rust formatting
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "smod/**/*.rs"
+      - "smod/Cargo.toml"
+      - ".github/workflows/rust-format.yml"
+  pull_request:
+    paths:
+      - "smod/**/*.rs"
+      - "smod/Cargo.toml"
+      - ".github/workflows/rust-format.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  fmt:
+    name: Check Rust formatting
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install stable Rust
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt
+
+      - name: Check formatting
+        working-directory: smod
+        run: cargo fmt --all -- --check

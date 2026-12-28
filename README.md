@@ -1,4 +1,4 @@
-![ShoulderSkating icon](icon.png)
+![ShoulderSkating banner](banner.svg)
 
 # ShoulderSkating
 
@@ -15,6 +15,11 @@ ShoulderSkating is a **Rust-based, client-side Minecraft third-person camera mod
 The project is organized as a source-first repository, inspired by the layout and documentation style of [LetMeAFK](https://github.com/skyeslav/letmeafk). The original distributable `.smod` is kept alongside the unpacked Rust project.
 
 > **Compatibility:** the packaged source currently targets Minecraft 26.3 and the Sunrise revision pinned in `smod/sunrise-mod.toml`. Check the compatibility metadata before installing it on a different game or loader version.
+
+## Quick start
+
+- **Toggle shoulder-surfing view:** open **Options → Controls → Shoulder Surfing** and bind **Enter Shoulder Surfing**. It is unbound by default. You can also use the perspective-cycle key (normally **F5**) to move through enabled camera views.
+- **F3 three times:** this shortcut is not implemented in the current source yet, so pressing F3 three times will not toggle ShoulderSkating in this version.
 
 ## Features
 

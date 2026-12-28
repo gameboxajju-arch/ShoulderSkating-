@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/gameboxajju-arch/ShoulderSkating-/releases/latest"><img src="https://img.shields.io/github/v/release/gameboxajju-arch/ShoulderSkating-" alt="Latest release"></a>
-  <a href="https://github.com/gameboxajju-arch/ShoulderSkating-/actions"><img src="https://img.shields.io/github/actions/workflow/status/gameboxajju-arch/ShoulderSkating-/validate-package.yml?label=package%20validation" alt="Package validation"></a>
+  <a href="https://github.com/gameboxajju-arch/ShoulderSkating-/actions/workflows/validate-package.yml"><img src="https://img.shields.io/github/actions/workflow/status/gameboxajju-arch/ShoulderSkating-/validate-package.yml?label=package%20validation" alt="Package validation"></a>
   <a href="https://github.com/gameboxajju-arch/ShoulderSkating-/stargazers"><img src="https://img.shields.io/github/stars/gameboxajju-arch/ShoulderSkating-" alt="GitHub stars"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
   <a href="https://github.com/gameboxajju-arch/ShoulderSkating-/commits/main"><img src="https://img.shields.io/github/last-commit/gameboxajju-arch/ShoulderSkating-" alt="Last commit"></a>
@@ -31,17 +31,17 @@ The current source package exposes **93 settings** and **19 key mappings**. For 
 
 ## Screenshots
 
-The images below are reference screenshots from the original [Shoulder Surfing Reloaded project](https://modrinth.com/mod/shoulder-surfing-reloaded). They illustrate the upstream camera concept and settings; they are **not screenshots of the current ShoulderSkating build**.
+The screenshots below show the shoulder-camera views and settings interface represented by this project.
 
 ### Shoulder-camera views
 
-![Original Shoulder Surfing Reloaded camera reference views](smod/page/shoulder-views.jpg)
+![ShoulderSkating camera views](smod/page/shoulder-views.jpg)
 
-### Settings reference
+### Settings
 
-![Original Shoulder Surfing Reloaded settings reference](smod/page/settings-views.jpg)
+![ShoulderSkating settings](smod/page/settings-views.jpg)
 
-*Reference screenshot credit: Shoulder Surfing Reloaded and its original authors/contributors. See the [upstream project](https://github.com/Exopandora/ShoulderSurfing) and [Modrinth page](https://modrinth.com/mod/shoulder-surfing-reloaded).*
+*The camera concept and original project are credited to [Shoulder Surfing Reloaded](https://github.com/Exopandora/ShoulderSurfing) and its authors/contributors.*
 
 ## Installation
 
@@ -66,13 +66,17 @@ CARGO_TARGET_DIR=target cargo test
 cargo clippy --all-targets -- -D warnings
 ```
 
-The Sunrise SDK and native compatibility revisions are pinned in `smod/sunrise-mod.toml`. The commands above check, build, test and lint the source; they do not publish a release.
+The Sunrise SDK and native compatibility revisions are pinned in `smod/sunrise-mod.toml`. These commands check, build, test and lint the source; they do not publish a release. GitHub Actions currently checks Rust formatting; the Sunrise SDK-dependent build and test commands remain documented for a compatible local environment.
 
 ## Repository structure
 
 ```text
 .
-├── .github/workflows/       # Package validation and source extraction
+├── .github/
+│   ├── ISSUE_TEMPLATE/      # Bug report and feature request forms
+│   ├── workflows/           # Metadata, formatting, package and source checks
+│   ├── PULL_REQUEST_TEMPLATE.md
+│   └── release.yml          # Automated release-note categories
 ├── smod/
 │   ├── src/                 # Rust mod implementation
 │   ├── assets/              # Mod assets and language resources
@@ -83,9 +87,11 @@ The Sunrise SDK and native compatibility revisions are pinned in `smod/sunrise-m
 │   ├── README.md            # Detailed feature and settings guide
 │   ├── LICENSE
 │   └── NOTICE
+├── CHANGELOG.md             # Version history and compatibility notes
+├── RELEASE_NOTES.md         # Prepared notes for the current package
 ├── compatibility.json       # Supported game/SDK revision metadata
 ├── horizon-registry.toml    # Registry metadata
-├── icon.png                 # Project icon
+├── icon.png
 ├── shoulderskating-banner.gif
 ├── shoulderSkating.smod     # Distributable mod package
 ├── LICENSE
@@ -95,12 +101,14 @@ The Sunrise SDK and native compatibility revisions are pinned in `smod/sunrise-m
 
 ## Automation
 
-GitHub Actions currently provides two repository checks:
+GitHub Actions provides four focused workflows:
 
+- **Repository checks** validate the compatibility JSON, registry and mod TOML metadata, and confirm required project files are present.
+- **Rust formatting** checks formatting of the Rust source with `cargo fmt --check`.
 - **Package validation** checks that the distributable archive is readable and contains the required manifests, source entry point and legal files.
 - **Source extraction** can unpack the checked-in `.smod` archive into `smod/` when the source directory is not already present.
 
-These workflows do not automatically compile, publish or upload a new mod release.
+These workflows do not automatically compile the mod with the Sunrise SDK, publish a release, or upload a new mod package. Release publication remains a deliberate maintainer action.
 
 ## Compatibility and known differences
 

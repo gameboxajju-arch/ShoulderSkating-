@@ -1,8 +1,12 @@
 # Metadata for a mod registry entry.
 name = "ShoulderSkating"
-summary = "A Rust-native over-the-shoulder third-person camera mod for Minecraft on Sunrise."
-description = """ShoulderSkating brings an over-the-shoulder third-person camera to the Sunrise-native Minecraft mod environment. It includes adjustable camera offsets, smooth transitions, left/right shoulder swapping, a decoupled camera and Free Look, camera collision handling, dynamic crosshair and camera-based object picking, view-bobbing controls, optional FOV override and configurable perspective/key mappings.
+summary = "A configurable over-the-shoulder camera for Minecraft on Sunrise."
+description = """ShoulderSkating is a client-side, Rust-native port of Shoulder Surfing Reloaded for the Sunrise mod platform.
 
-This is a client-side port of Shoulder Surfing Reloaded by Exopandora and contributors, ported to Sunrise by arismoko and modified by Azhar. Check the compatibility metadata for the supported Minecraft and Sunrise revisions before installing."""
+Features include adjustable shoulder-camera offsets and smooth transitions, left/right shoulder swapping, a decoupled camera and Free Look, camera collision, configurable perspective controls, camera-aware object picking and adaptive crosshair options.
+
+The current source package targets Minecraft 26.3 and the exact Sunrise and Mixins revisions recorded in compatibility.json. Compatibility with other versions is not guaranteed. See the project README and smod/README.md for installation, settings, known differences and build instructions.
+
+Based on Shoulder Surfing Reloaded by Exopandora and contributors; ported to Sunrise by arismoko and further modified by Azhar. See LICENSE and NOTICE for attribution."""
 authors = ["Azhar", "arismoko"]
 license = "MIT"

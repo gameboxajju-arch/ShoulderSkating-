@@ -4,61 +4,59 @@
 
 <p align="center">
   <a href="https://github.com/gameboxajju-arch/ShoulderSkating-/releases/latest"><img src="https://img.shields.io/github/v/release/gameboxajju-arch/ShoulderSkating-" alt="Latest release"></a>
-  <a href="https://github.com/gameboxajju-arch/ShoulderSkating-/actions/workflows/extract-smod-source.yml"><img src="https://github.com/gameboxajju-arch/ShoulderSkating-/actions/workflows/extract-smod-source.yml/badge.svg" alt="Source extraction"></a>
-  <a href="https://github.com/gameboxajju-arch/ShoulderSkating-/stargazers"><img src="https://img.shields.io/github/stars/gameboxajju-arch/ShoulderSkating-" alt="Stars"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-see%20LICENSE-blue" alt="License"></a>
+  <a href="https://github.com/gameboxajju-arch/ShoulderSkating-/actions"><img src="https://img.shields.io/github/actions/workflow/status/gameboxajju-arch/ShoulderSkating-/validate-package.yml?label=package%20validation" alt="Package validation"></a>
+  <a href="https://github.com/gameboxajju-arch/ShoulderSkating-/stargazers"><img src="https://img.shields.io/github/stars/gameboxajju-arch/ShoulderSkating-" alt="GitHub stars"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
   <a href="https://github.com/gameboxajju-arch/ShoulderSkating-/commits/main"><img src="https://img.shields.io/github/last-commit/gameboxajju-arch/ShoulderSkating-" alt="Last commit"></a>
 </p>
 
-ShoulderSkating is a **Rust-based, client-side Minecraft third-person camera mod** for the Sunrise/Starling ecosystem. It ports the core Shoulder Surfing Reloaded experience to Sunrise's native Rust mod API.
+**A configurable over-the-shoulder camera for Minecraft on Sunrise.**
 
-The project is organized as a source-first repository, inspired by the layout and documentation style of [LetMeAFK](https://github.com/skyeslav/letmeafk). The original distributable `.smod` is kept alongside the unpacked Rust project.
+ShoulderSkating is a client-side, Rust-native port of [Shoulder Surfing Reloaded](https://github.com/Exopandora/ShoulderSurfing). It brings a customizable third-person shoulder camera, independent camera movement, shoulder swapping and camera-aware targeting to the Sunrise mod platform.
 
-> **Compatibility:** the packaged source currently targets Minecraft 26.3 and the Sunrise revision pinned in `smod/sunrise-mod.toml`. Check the compatibility metadata before installing it on a different game or loader version.
-
-## Quick start
-
-- **Toggle shoulder-surfing view:** open **Options → Controls → Shoulder Surfing** and bind **Enter Shoulder Surfing**. It is unbound by default. You can also use the perspective-cycle key (normally **F5**) to move through enabled camera views.
+> **Compatibility notice:** the current package targets **Minecraft 26.3** and the exact Sunrise/Mixins revisions recorded in [compatibility.json](compatibility.json). Other versions are not guaranteed to work.
 
 ## Features
 
-- **Shoulder-surfing perspective** with first-person and third-person perspective cycling.
-- **Adjustable camera offsets** on the X, Y and Z axes, with smooth transitions, limits and presets.
-- **Decoupled camera** and Free Look, so the camera can turn independently of the player's body.
-- **Left/right shoulder swapping** and configurable key mappings.
-- **Camera collision handling** to keep the view from passing through blocks.
-- **Dynamic crosshair and object picking**, including camera-based targeting and obstruction indicators.
-- **View-bobbing controls**, optional FOV override, player hiding rules and held-map overlay.
-- **93 in-game settings** and 19 key mappings in the current source package.
+- **Custom shoulder camera** — adjust horizontal, vertical and forward camera offsets, movement limits and transition speed.
+- **Left/right shoulder swap** — move the camera to either side of the player.
+- **Independent camera movement** — use a decoupled camera and Free Look to look around without immediately turning the player.
+- **Perspective controls** — cycle or directly select enabled camera perspectives.
+- **Camera collision** — prevent the camera from passing through blocks.
+- **Camera-aware targeting** — configure object picking and crosshair behavior for the shoulder view.
+- **Adaptive crosshair options** — choose static, dynamic or item-aware styles, with obstruction indicators.
+- **Additional customization** — view-bobbing behavior, optional FOV override, player visibility rules and a held-map overlay.
 
-See [smod/README.md](smod/README.md) for the detailed feature list, known differences from the original mod, configuration notes and build commands.
+The current source package exposes **93 settings** and **19 key mappings**. For the full settings reference and known differences from the upstream project, see [the detailed mod documentation](smod/README.md).
 
 ## Screenshots
 
-These reference images show the original [Shoulder Surfing Reloaded project on Modrinth](https://modrinth.com/mod/shoulder-surfing-reloaded). They are included to illustrate the upstream shoulder-camera view and settings that inspired this port; they are **not claimed as original ShoulderSkating screenshots**.
+The images below are reference screenshots from the original [Shoulder Surfing Reloaded project](https://modrinth.com/mod/shoulder-surfing-reloaded). They illustrate the upstream camera concept and settings; they are **not screenshots of the current ShoulderSkating build**.
 
-### Shoulder / third-person POV
+### Shoulder-camera views
 
-![Shoulder Surfing Reloaded — three shoulder-camera reference views](smod/page/shoulder-views.jpg)
+![Original Shoulder Surfing Reloaded camera reference views](smod/page/shoulder-views.jpg)
 
-### Original settings menu
+### Settings reference
 
-![Shoulder Surfing Reloaded — camera and key-binding settings](smod/page/settings-views.jpg)
+![Original Shoulder Surfing Reloaded settings reference](smod/page/settings-views.jpg)
 
-*Screenshot credit: Shoulder Surfing Reloaded and its original authors/contributors. Source: [Modrinth project page](https://modrinth.com/mod/shoulder-surfing-reloaded). The upstream project is licensed under MIT; see [its Modrinth page](https://modrinth.com/mod/shoulder-surfing-reloaded) and [source repository](https://github.com/Exopandora/ShoulderSurfing).*
+*Reference screenshot credit: Shoulder Surfing Reloaded and its original authors/contributors. See the [upstream project](https://github.com/Exopandora/ShoulderSurfing) and [Modrinth page](https://modrinth.com/mod/shoulder-surfing-reloaded).*
 
-## Install
+## Installation
 
-1. Download `shoulderSkating.smod` from this repository or from [GitHub Releases](https://github.com/gameboxajju-arch/ShoulderSkating-/releases).
-2. Open a compatible Sunrise-based launcher.
-3. Install the local `.smod` file using the launcher's mod installation screen.
-4. Enable the mod in the launcher and start a compatible game instance.
+1. Download the `shoulderSkating.smod` package from the repository or a published [GitHub Release](https://github.com/gameboxajju-arch/ShoulderSkating-/releases).
+2. Open a launcher that supports the Sunrise mod platform.
+3. Use the launcher's mod installation/import screen to install the `.smod` file.
+4. Enable the mod in the game instance and launch a compatible Minecraft version.
 
-The package is a native mod. Only install it if you trust the source, and make sure your Minecraft, Sunrise and mod versions match. The checked-in `.smod` is the original distributable and has been preserved; the updated ShoulderSkating display name is in the source manifest. A newly built `.smod` is needed for that manifest change to appear in the installed package.
+After launching, open **Options → Mods → Shoulder Surfing Reloaded** to configure the mod. To assign or change controls, open **Options → Controls → Shoulder Surfing**. The **Enter Shoulder Surfing** binding can be assigned there if you want a dedicated key; it is unbound by default.
+
+Only install mod packages from sources you trust. Check the compatibility information before use.
 
 ## Build from source
 
-The unpacked Rust crate is in `smod/`.
+The unpacked Rust project is in `smod/`. You need the compatible Rust toolchain and Sunrise mod CLI.
 
 ```sh
 cd smod
@@ -68,30 +66,28 @@ CARGO_TARGET_DIR=target cargo test
 cargo clippy --all-targets -- -D warnings
 ```
 
-The Sunrise SDK revision is pinned in `smod/sunrise-mod.toml`. The Sunrise mod toolchain fetches the SDK required by the manifest.
+The Sunrise SDK and native compatibility revisions are pinned in `smod/sunrise-mod.toml`. The commands above check, build, test and lint the source; they do not publish a release.
 
-## Repository layout
+## Repository structure
 
 ```text
 .
-├── .github/
-│   └── workflows/
-│       ├── extract-smod-source.yml
-│       └── validate-package.yml
+├── .github/workflows/       # Package validation and source extraction
 ├── smod/
-│   ├── assets/             # Mod textures and language resources
-│   ├── page/               # Store-page screenshots
-│   ├── src/                # Rust implementation
+│   ├── src/                 # Rust mod implementation
+│   ├── assets/              # Mod assets and language resources
+│   ├── page/                # Project-page images
 │   ├── Cargo.toml
-│   ├── Cargo.lock
-│   ├── sunrise-mod.toml    # Native mod identity and pinned SDK
-│   ├── page.toml           # Mod page metadata
+│   ├── sunrise-mod.toml     # Mod identity and pinned SDK revisions
+│   ├── page.toml            # Project listing metadata
+│   ├── README.md            # Detailed feature and settings guide
 │   ├── LICENSE
 │   └── NOTICE
-├── compatibility.json
-├── horizon-registry.toml
-├── icon.png
-├── shoulderSkating.smod   # Original distributable package
+├── compatibility.json       # Supported game/SDK revision metadata
+├── horizon-registry.toml    # Registry metadata
+├── icon.png                 # Project icon
+├── shoulderskating-banner.gif
+├── shoulderSkating.smod     # Distributable mod package
 ├── LICENSE
 ├── NOTICE
 └── README.md
@@ -99,17 +95,31 @@ The Sunrise SDK revision is pinned in `smod/sunrise-mod.toml`. The Sunrise mod t
 
 ## Automation
 
-- **Extract packaged Rust source** unpacks the original `.smod` archive into `smod/` when the package or README changes, and can also be run manually from the Actions tab.
-- **Validate distributable package** checks that the archive is readable and contains the required Rust source and mod manifests.
+GitHub Actions currently provides two repository checks:
 
-Both workflows preserve the original `.smod` file. They do not compile a new package or publish a release automatically.
+- **Package validation** checks that the distributable archive is readable and contains the required manifests, source entry point and legal files.
+- **Source extraction** can unpack the checked-in `.smod` archive into `smod/` when the source directory is not already present.
 
-## Compatibility
+These workflows do not automatically compile, publish or upload a new mod release.
 
-See [compatibility.json](compatibility.json) and [smod/sunrise-mod.toml](smod/sunrise-mod.toml) for the exact game and Sunrise revisions. Compatibility with other versions is not guaranteed.
+## Compatibility and known differences
 
-## Credits and licensing
+ShoulderSkating is a **client-side** mod intended for single-player and multiplayer. The server remains authoritative for interaction-range checks. Exact supported revisions are listed in [compatibility.json](compatibility.json).
 
-ShoulderSkating is based on the camera concept and upstream work of [Shoulder Surfing Reloaded](https://modrinth.com/mod/shoulder-surfing-reloaded), created by its original authors and contributors (including the upstream [GitHub project](https://github.com/Exopandora/ShoulderSurfing)). The Sunrise port was made by arismoko and further modified by Azhar. The Modrinth page is credited as the source for the reference screenshots above.
+This is a native Sunrise port, not a byte-for-byte copy of the original mod. Some upstream behavior and integrations are not currently available. The detailed [differences section](smod/README.md#differences-from-the-original) documents the known gaps and implementation-specific behavior.
 
-The original project code and assets retain their MIT licensing. The terms for Azhar's modifications are stated at the top of [LICENSE](LICENSE). See [NOTICE](NOTICE) for attribution details.
+## Credits and license
+
+ShoulderSkating is based on [Shoulder Surfing Reloaded](https://github.com/Exopandora/ShoulderSurfing) by Exopandora and its contributors. The project was ported to Sunrise by arismoko and further modified by Azhar.
+
+The upstream project and included original code/assets are attributed under the MIT license. See [LICENSE](LICENSE) and [NOTICE](NOTICE) for the applicable terms and attribution.
+
+## Contributing and reporting issues
+
+Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a change. When reporting a bug, include your Minecraft version, Sunrise revision, mod version, steps to reproduce and relevant logs. Avoid posting private information or entire unfiltered log files.
+
+---
+
+<p align="center">
+  <sub>ShoulderSkating · A shoulder camera for Sunrise</sub>
+</p>

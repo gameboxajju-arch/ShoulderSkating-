@@ -1,0 +1,51 @@
+name: Repository checks
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "compatibility.json"
+      - "horizon-registry.toml"
+      - "smod/sunrise-mod.toml"
+      - ".github/workflows/repository-checks.yml"
+  pull_request:
+    paths:
+      - "compatibility.json"
+      - "horizon-registry.toml"
+      - "smod/sunrise-mod.toml"
+      - ".github/workflows/repository-checks.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  metadata:
+    name: Validate project metadata
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Validate JSON and TOML files
+        run: |
+          python3 - <<'PY'
+          import json
+          import tomllib
+          from pathlib import Path
+
+          json.loads(Path("compatibility.json").read_text(encoding="utf-8"))
+          for filename in ("horizon-registry.toml", "smod/sunrise-mod.toml"):
+              with Path(filename).open("rb") as file:
+                  tomllib.load(file)
+          print("Project metadata files are valid JSON/TOML.")
+          PY
+
+      - name: Check required project files
+        run: |
+          test -s README.md
+          test -s CONTRIBUTING.md
+          test -s LICENSE
+          test -s NOTICE
+          test -s shoulderSkating.smod
+          echo "Required repository files are present."

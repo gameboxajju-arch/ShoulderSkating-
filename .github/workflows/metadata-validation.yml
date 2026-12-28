@@ -1,0 +1,52 @@
+name: Metadata validation
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "smod/assets/**/*.json"
+      - "**/*.toml"
+      - "compatibility.json"
+      - ".github/workflows/metadata-validation.yml"
+  pull_request:
+    paths:
+      - "smod/assets/**/*.json"
+      - "**/*.toml"
+      - "compatibility.json"
+      - ".github/workflows/metadata-validation.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate JSON and TOML
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Parse all JSON and TOML files
+        run: |
+          python3 - <<'PY'
+          import json
+          import tomllib
+          from pathlib import Path
+
+          json_files = sorted(set(Path(".").rglob("*.json")) - {Path("smod/target")})
+          toml_files = sorted(Path(".").rglob("*.toml"))
+
+          for path in json_files:
+              if any(part in {".git", "target"} for part in path.parts):
+                  continue
+              json.loads(path.read_text(encoding="utf-8"))
+
+          for path in toml_files:
+              if any(part in {".git", "target"} for part in path.parts):
+                  continue
+              with path.open("rb") as stream:
+                  tomllib.load(stream)
+
+          print(f"Validated {len(json_files)} JSON files and {len(toml_files)} TOML files.")
+          PY

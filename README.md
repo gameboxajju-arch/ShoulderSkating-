@@ -31,10 +31,21 @@ See [smod/README.md](smod/README.md) for the detailed feature list, known differ
 
 ## Screenshots
 
-| Shoulder view | Camera settings |
+The following are reference screenshots of the original [Shoulder Surfing Reloaded project on Modrinth](https://modrinth.com/mod/shoulder-surfing-reloaded), included to illustrate the camera style and settings that inspired this port. They are **not presented as newly captured ShoulderSkating gameplay**.
+
+### Shoulder / third-person views
+
+| Wide view | Closer view | Alternate view |
+|---|---|---|
+| ![Shoulder Surfing Reloaded reference: wide shoulder view](smod/page/shoulder-view-1.jpg) | ![Shoulder Surfing Reloaded reference: closer shoulder view](smod/page/shoulder-view-2.jpg) | ![Shoulder Surfing Reloaded reference: alternate shoulder view](smod/page/shoulder-view-3.jpg) |
+
+### Settings and key bindings
+
+| Camera settings | Key bindings |
 |---|---|
-| ![Shoulder view](smod/page/default.png) | ![Settings](smod/page/settings.png) |
-| ![Swap shoulder](smod/page/swap.png) | ![Camera offset](smod/page/offset-right.png) |
+| ![Original Shoulder Surfing Reloaded camera settings](smod/page/original-camera-settings.jpg) | ![Original Shoulder Surfing Reloaded key bindings](smod/page/original-key-bindings.jpg) |
+
+*Screenshot credit: Shoulder Surfing Reloaded, by its original authors and contributors. Source: [Modrinth project page](https://modrinth.com/mod/shoulder-surfing-reloaded).*
 
 ## Install
 
@@ -99,7 +110,7 @@ See [compatibility.json](compatibility.json) and [smod/sunrise-mod.toml](smod/su
 
 ## Credits and licensing
 
-This is a Sunrise port of [Shoulder Surfing Reloaded](https://github.com/Exopandora/ShoulderSurfing) by Exopandora and contributors, ported to Sunrise by arismoko and modified by Azhar.
+ShoulderSkating is based on the camera concept and upstream work of [Shoulder Surfing Reloaded](https://modrinth.com/mod/shoulder-surfing-reloaded), created by its original authors and contributors (including the upstream [GitHub project](https://github.com/Exopandora/ShoulderSurfing)). The Sunrise port was made by arismoko and further modified by Azhar. The Modrinth page is credited as the source for the reference screenshots above.
 
 The original project code and assets retain their MIT licensing. The terms for Azhar's modifications are stated at the top of [LICENSE](LICENSE). See [NOTICE](NOTICE) for attribution details.
 

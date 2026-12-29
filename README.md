@@ -1,8 +1,4 @@
-# ShoulderSkating
-
-<p align="center">
-  <img src="shoulderskating-banner-still.png" alt="ShoulderSkating banner" width="100%">
-</p>
+![ShoulderSkating](shoulderskating-banner-still.png)
 
 <p align="center">
   <a href="https://github.com/gameboxajju-arch/ShoulderSkating-/releases/latest"><img src="https://img.shields.io/github/v/release/gameboxajju-arch/ShoulderSkating-" alt="Latest release"></a>

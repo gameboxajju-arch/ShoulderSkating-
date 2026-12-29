@@ -58,6 +58,7 @@ Only install mod packages from sources you trust. Check the compatibility inform
 
 - [Controls reference](docs/CONTROLS.md)
 - [Configuration guide](docs/CONFIGURATION.md)
+- [Complete settings reference (all 93 settings)](docs/SETTINGS.md)
 - [Compatibility policy](docs/COMPATIBILITY.md)
 - [Troubleshooting](docs/TROUBLESHOOTING.md)
 - [Support](SUPPORT.md)

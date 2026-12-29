@@ -50,7 +50,7 @@ The screenshots below show the shoulder-camera views and settings interface repr
 3. Use the launcher's mod installation/import screen to install the `.smod` file.
 4. Enable the mod in the game instance and launch a compatible Minecraft version.
 
-After launching, open **Options → Mods → Shoulder Surfing Reloaded** to configure the mod. To assign or change controls, open **Options → Controls → Shoulder Surfing**. The **Enter Shoulder Surfing** binding can be assigned there if you want a dedicated key; it is unbound by default.
+After launching, open **Options → Mods → Shoulder skating** to configure the mod. To assign or change controls, open **Options → Controls → Shoulder Surfing**. The **Enter Shoulder skating** binding can be assigned there if you want a dedicated key; it is unbound by default.
 
 Only install mod packages from sources you trust. Check the compatibility information before use.
 

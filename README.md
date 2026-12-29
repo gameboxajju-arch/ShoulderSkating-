@@ -1,5 +1,3 @@
-![ShoulderSkating banner](shoulderskating-banner.gif)
-
 # ShoulderSkating
 
 <p align="center">
@@ -104,7 +102,6 @@ The Sunrise SDK and native compatibility revisions are pinned in `smod/sunrise-m
 ├── compatibility.json       # Supported game/SDK revision metadata
 ├── horizon-registry.toml    # Registry metadata
 ├── icon.png
-├── shoulderskating-banner.gif
 ├── shoulderSkating.smod     # Distributable mod package
 ├── LICENSE
 ├── NOTICE

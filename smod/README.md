@@ -30,6 +30,9 @@ Client-side only: works in single player and on any multiplayer server. Server c
 
 ## Settings
 
+For a setting-by-setting explanation of all 93 controls, including defaults and allowed ranges, see the repository's [complete settings reference](../docs/SETTINGS.md).
+
+
 Open **Options → Mods → Shoulder Surfing Reloaded** to configure the mod. The current build exposes **93 settings** grouped into the sections below. Open **Options → Controls → Shoulder Surfing** to rebind its 19 key mappings.
 
 - **Camera** — set the shoulder camera's X/Y/Z position, movement limits, adjustment step size and transition speed. Dynamic offsets and per-situation multipliers/modifiers adapt the view while sprinting, aiming, fall-flying, climbing or riding. You can also enable the decoupled camera, choose view-bobbing behavior, control how the camera-distance attribute is applied, and optionally override FOV.

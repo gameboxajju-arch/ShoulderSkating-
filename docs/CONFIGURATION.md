@@ -1,5 +1,11 @@
 # Configuration
 
+> ⭐ **Looking for every setting explained individually?**
+>
+> **[📖 Open the Complete Settings Guide — all 93 settings](SETTINGS.md)**
+>
+> Includes descriptions, defaults, allowed ranges and configuration keys.
+
 ## In-game settings
 
 Open **Options → Mods → Shoulder Surfing Reloaded**. The current source package exposes 93 settings grouped into:

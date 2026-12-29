@@ -56,9 +56,14 @@ Only install mod packages from sources you trust. Check the compatibility inform
 
 ## 📚 Documentation
 
+> ⭐ **Want to know what every option does?**
+>
+> 📖 **[OPEN THE COMPLETE SETTINGS GUIDE →](docs/SETTINGS.md)**
+>
+> All **93 in-game settings**, explained with descriptions, default values, ranges and config keys — all in one place.
+
 - [Controls reference](docs/CONTROLS.md)
 - [Configuration guide](docs/CONFIGURATION.md)
-- [Complete settings reference (all 93 settings)](docs/SETTINGS.md)
 - [Compatibility policy](docs/COMPATIBILITY.md)
 - [Troubleshooting](docs/TROUBLESHOOTING.md)
 - [Support](SUPPORT.md)

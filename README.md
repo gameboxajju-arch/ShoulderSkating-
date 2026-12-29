@@ -1,6 +1,10 @@
 # ShoulderSkating
 
 <p align="center">
+  <img src="shoulderskating-banner-still.png" alt="ShoulderSkating banner" width="100%">
+</p>
+
+<p align="center">
   <a href="https://github.com/gameboxajju-arch/ShoulderSkating-/releases/latest"><img src="https://img.shields.io/github/v/release/gameboxajju-arch/ShoulderSkating-" alt="Latest release"></a>
   <a href="https://github.com/gameboxajju-arch/ShoulderSkating-/actions/workflows/validate-package.yml"><img src="https://img.shields.io/github/actions/workflow/status/gameboxajju-arch/ShoulderSkating-/validate-package.yml?label=package%20validation" alt="Package validation"></a>
   <a href="https://github.com/gameboxajju-arch/ShoulderSkating-/stargazers"><img src="https://img.shields.io/github/stars/gameboxajju-arch/ShoulderSkating-" alt="GitHub stars"></a>

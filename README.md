@@ -31,27 +31,15 @@ The current source package exposes **93 settings** and **19 key mappings**. For 
 
 ## 📸 Screenshots
 
-These are the original **1280 × 720 PNG captures**. They are shown individually to keep the in-game details sharp instead of shrinking them into compressed collages.
+The screenshots below show the shoulder-camera views and settings interface represented by this project.
 
 ### 🎥 Shoulder-camera views
 
-**Default shoulder view**
-
-![Default ShoulderSkating camera view](smod/page/default.png)
-
-**Right-side camera offset**
-
-![ShoulderSkating right-side camera offset](smod/page/offset-right.png)
-
-**Swapping shoulders**
-
-![ShoulderSkating shoulder swap](smod/page/swap.png)
+![ShoulderSkating camera views](smod/page/shoulder-views.jpg)
 
 ### ⚙️ Settings
 
-**In-game camera settings**
-
-![ShoulderSkating in-game settings](smod/page/settings.png)
+![ShoulderSkating settings](smod/page/settings-views.jpg)
 
 *The camera concept and original project are credited to [Shoulder Surfing Reloaded](https://github.com/Exopandora/ShoulderSurfing) and its authors/contributors.*
 

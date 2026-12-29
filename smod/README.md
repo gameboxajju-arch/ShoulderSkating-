@@ -30,7 +30,7 @@ Client-side only: works in single player and on any multiplayer server. Server c
 
 ## Settings
 
-For a setting-by-setting explanation of all 93 controls, including defaults and allowed ranges, see the repository's [complete settings reference](../docs/SETTINGS.md).
+> ⭐ **[📖 Open the Complete Settings Guide — all 93 settings](../docs/SETTINGS.md)** for individual explanations, defaults, allowed ranges and config keys.
 
 
 Open **Options → Mods → Shoulder Surfing Reloaded** to configure the mod. The current build exposes **93 settings** grouped into the sections below. Open **Options → Controls → Shoulder Surfing** to rebind its 19 key mappings.

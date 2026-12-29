@@ -31,15 +31,27 @@ The current source package exposes **93 settings** and **19 key mappings**. For 
 
 ## 📸 Screenshots
 
-The screenshots below show the shoulder-camera views and settings interface represented by this project.
+These are the original **1280 × 720 PNG captures**. They are shown individually to keep the in-game details sharp instead of shrinking them into compressed collages.
 
 ### 🎥 Shoulder-camera views
 
-![ShoulderSkating camera views](smod/page/shoulder-views.jpg)
+**Default shoulder view**
+
+![Default ShoulderSkating camera view](smod/page/default.png)
+
+**Right-side camera offset**
+
+![ShoulderSkating right-side camera offset](smod/page/offset-right.png)
+
+**Swapping shoulders**
+
+![ShoulderSkating shoulder swap](smod/page/swap.png)
 
 ### ⚙️ Settings
 
-![ShoulderSkating settings](smod/page/settings-views.jpg)
+**In-game camera settings**
+
+![ShoulderSkating in-game settings](smod/page/settings.png)
 
 *The camera concept and original project are credited to [Shoulder Surfing Reloaded](https://github.com/Exopandora/ShoulderSurfing) and its authors/contributors.*
 
@@ -99,7 +111,11 @@ The Sunrise SDK and native compatibility revisions are pinned in `smod/sunrise-m
 │   ├── README.md            # Detailed feature and settings guide
 │   ├── LICENSE
 │   └── NOTICE
-├── docs/                    # Controls, configuration, compatibility and troubleshooting\n├── SECURITY.md              # Private vulnerability reporting guidance\n├── SUPPORT.md               # User support guidance\n├── CODE_OF_CONDUCT.md       # Community expectations\n├── CHANGELOG.md             # Version history and compatibility notes
+├── docs/                    # Controls, configuration, compatibility and troubleshooting
+├── SECURITY.md              # Private vulnerability reporting guidance
+├── SUPPORT.md               # User support guidance
+├── CODE_OF_CONDUCT.md       # Community expectations
+├── CHANGELOG.md             # Version history and compatibility notes
 ├── RELEASE_NOTES.md         # Prepared notes for the current package
 ├── compatibility.json       # Supported game/SDK revision metadata
 ├── horizon-registry.toml    # Registry metadata
@@ -117,7 +133,9 @@ GitHub Actions provides four focused workflows:
 - **Repository checks** validate the compatibility JSON, registry and mod TOML metadata, and confirm required project files are present.
 - **Rust formatting** checks formatting of the Rust source with `cargo fmt --check`.
 - **Package validation** checks that the distributable archive is readable and contains the required manifests, source entry point and legal files.
-- **Source extraction** can unpack the checked-in `.smod` archive into `smod/` when the source directory is not already present.\n- **Metadata validation** parses project and localization JSON/TOML files.\n- **Package checksum** creates a SHA-256 checksum file as a downloadable Actions artifact when the package changes. Dependabot checks GitHub Actions dependencies weekly.
+- **Source extraction** can unpack the checked-in `.smod` archive into `smod/` when the source directory is not already present.
+- **Metadata validation** parses project and localization JSON/TOML files.
+- **Package checksum** creates a SHA-256 checksum file as a downloadable Actions artifact when the package changes. Dependabot checks GitHub Actions dependencies weekly.
 
 These workflows do not automatically compile the mod with the Sunrise SDK, publish a release, or upload a new mod package. Release publication remains a deliberate maintainer action.
 

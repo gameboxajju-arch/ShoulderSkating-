@@ -56,11 +56,13 @@ Only install mod packages from sources you trust. Check the compatibility inform
 
 ## 📚 Documentation
 
-> ⭐ **Want to know what every option does?**
->
-> 📖 **[OPEN THE COMPLETE SETTINGS GUIDE →](docs/SETTINGS.md)**
->
-> All **93 in-game settings**, explained with descriptions, default values, ranges and config keys — all in one place.
+<p align="center">
+  <img src="docs/settings-guide-glow.svg" alt="Want to know what every option does? Open the complete settings guide. All 93 in-game settings are explained with descriptions, default values, ranges and config keys." width="100%">
+</p>
+
+<p align="center">
+  <a href="docs/SETTINGS.md"><strong>📖 OPEN THE COMPLETE SETTINGS GUIDE →</strong></a>
+</p>
 
 - [Controls reference](docs/CONTROLS.md)
 - [Configuration guide](docs/CONFIGURATION.md)

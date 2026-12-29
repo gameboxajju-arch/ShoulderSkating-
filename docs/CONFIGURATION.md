@@ -12,7 +12,7 @@ Open **Options → Mods → Shoulder Surfing Reloaded**. The current source pack
 - **GUI:** held-map overlay visibility, placement, scale and insets.
 - **Audio:** optional centering of nearby player sounds.
 
-Setting names and available choices are shown in the in-game menu. See the [full mod guide](../smod/README.md) for behavior and known port differences.
+Every active setting is documented individually in the [complete 93-setting reference](SETTINGS.md). See the [full mod guide](../smod/README.md) for behavior and known port differences.
 
 ## Key mappings
 
